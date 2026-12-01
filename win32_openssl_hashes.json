@@ -147,33 +147,33 @@
             "sha256": "82ab49b96cdcead6794c39a7260145e83e7b751c06b981b64b153de9f93aece1",
             "sha512": "50248f4bdce94c1575ce5d79cd0f5a4bffe558715827cfa2290df3a7802dd3a0b9d5787aec827a2415b6217c68ff7150562910fe3f6c7840059211d5a5a52dbb"
         },
-        "Win32OpenSSL-3_5_9.exe": {
-            "basever": "3.5.9",
+        "Win32OpenSSL-3_5_10.exe": {
+            "basever": "3.5.10",
             "subver": "",
             "arch": "INTEL",
             "bits": 32,
             "light": false,
             "installer": "exe",
-            "url": "https://slproweb.com/download/Win32OpenSSL-3_5_9.exe",
-            "size": 247228794,
-            "md5": "7f620abf1dffd135fd709dc0c466b2d3",
-            "sha1": "f49e51ba4a4ff2e7821dcbf2047f228c639c40fb",
-            "sha256": "bd4cd3d5b6a8b7545582778c3b8742741780edc8c9bd1c57004e95958c215e74",
-            "sha512": "4994b10ac59930f6efb37ff493099ebf1e83cf0ea839994650b41502ad07073664121b880ba2ec69718d30f34477cb87f93b87bdca1b5fb973cec86652753c25"
+            "url": "https://slproweb.com/download/Win32OpenSSL-3_5_10.exe",
+            "size": 247447130,
+            "md5": "9f70a6ff468740bf94d682055b94c75c",
+            "sha1": "ceabc97457bf64d4ab5fb3fadca358568b9f88fe",
+            "sha256": "c4bcaa789d70fd961fb03720d66476f846c5eec48a7262495314c237961423b7",
+            "sha512": "3427fc8bdfe3a87edf4f592087c7ea0d513268fda93486ddcf388ef4d82716556250fc38d51ac6c0c72c076587840e09037b896bba49b50251440b917ef5fca4"
         },
-        "Win32OpenSSL-3_5_9.msi": {
-            "basever": "3.5.9",
+        "Win32OpenSSL-3_5_10.msi": {
+            "basever": "3.5.10",
             "subver": "",
             "arch": "INTEL",
             "bits": 32,
             "light": false,
             "installer": "msi",
-            "url": "https://slproweb.com/download/Win32OpenSSL-3_5_9.msi",
-            "size": 247521280,
-            "md5": "85acc58a58cf1a980f0f45dc593cc97f",
-            "sha1": "0e42671b7d6450b12924a7c8f1a771504572cbfd",
-            "sha256": "cefce76df100342d3926b5457d30992041201242e19c7ec269988945d6a69a55",
-            "sha512": "8789f007dfea79d89a8f4845178d97ae2ac4e253c91bc1ab8f0ac26d66e74ae2d4bd119743f7d2d017ce067245e59e866f4ffc28d9e14a8a915f089185a90a7a"
+            "url": "https://slproweb.com/download/Win32OpenSSL-3_5_10.msi",
+            "size": 247738368,
+            "md5": "026d65f6ca2c18007bb039ea839f76cc",
+            "sha1": "5ff21926c91f6a9835900cfdcfcb005a2752b353",
+            "sha256": "1a1d916ca0582a19d9f2e7e8ce3cd569ec5ba8703bf02717079214abdff2b140",
+            "sha512": "327b945e8cec7e6695af7ff9d7ef7a548c0248ee07f2489c602ca3516476b0424c94433f9204de6a9159642c5d63e11943709be61f4413e18638ea84aafa4058"
         },
         "Win32OpenSSL-3_6_5.exe": {
             "basever": "3.6.5",
@@ -203,61 +203,61 @@
             "sha256": "7ec3ff800c8ae560f5f68cfda163f0089bd57ae857402cf42e27a8cbbabba2fd",
             "sha512": "86bfb53cffc1eeed83bc8fd2c9896f9206769ec820d0d88edaec91df6968c552f9a7e4552c47139b994bacbb23518789322a82e29ddedb14fd52219fb06fdaa3"
         },
-        "Win32OpenSSL-4_0_3.exe": {
-            "basever": "4.0.3",
+        "Win32OpenSSL-4_0_4.exe": {
+            "basever": "4.0.4",
             "subver": "",
             "arch": "INTEL",
             "bits": 32,
             "light": false,
             "installer": "exe",
-            "url": "https://slproweb.com/download/Win32OpenSSL-4_0_3.exe",
-            "size": 190003807,
-            "md5": "98b53dae5932d69259791222ea8bcb7b",
-            "sha1": "7d3b08bc97b6a661e8986673c7a71a29ad07c1f1",
-            "sha256": "545de3fec10090fcb2a43a3d999c5a61d3daa429ea44d0a360099c0de34ae35a",
-            "sha512": "44f0839620f788962073e9e1038d1a23fc380b9d4c697ffb644c9f23471aad19e2b2010478463b85234adfba51542b49954853f8954fd6ef23ff12dfb31eb2e8"
+            "url": "https://slproweb.com/download/Win32OpenSSL-4_0_4.exe",
+            "size": 190193987,
+            "md5": "12b4e24fce664844818ce0a202fda9a0",
+            "sha1": "c549df33eb40de301be303cb32c1cf87a6dcbd79",
+            "sha256": "1df49c6fbfb6350bb9feb368f0e791d1143a58a1daf98ea1477eda778dc22920",
+            "sha512": "6cab449ef94e9b2069ac9a62bcb56ac838dc39a9605973d53319b6e7825982397eadfdfafdf985ea74ff2e51d59a9809ec1ace16157e91569620296e0f92add9"
         },
-        "Win32OpenSSL-4_0_3.msi": {
-            "basever": "4.0.3",
+        "Win32OpenSSL-4_0_4.msi": {
+            "basever": "4.0.4",
             "subver": "",
             "arch": "INTEL",
             "bits": 32,
             "light": false,
             "installer": "msi",
-            "url": "https://slproweb.com/download/Win32OpenSSL-4_0_3.msi",
-            "size": 190230528,
-            "md5": "11006e103acfac8ffeb0d3fc46f4b229",
-            "sha1": "1b197d7594b74019eb2e0b119f008e3edd69ea05",
-            "sha256": "925568d460ce340f28335f65dfbdf30bff8552660fb702beab00b0b7eec90ece",
-            "sha512": "70a9e182aa4fc0f6093e7c14c2e09970d33fdbb9a60a6a3f8b8eeb4b8614ba2f885eb5ef51e6d9a4c828aaccad946506735ae06627ea307a36c5d5a17cae95e7"
+            "url": "https://slproweb.com/download/Win32OpenSSL-4_0_4.msi",
+            "size": 190423040,
+            "md5": "83b76fcb11c3e8991060ea3f394e3999",
+            "sha1": "0ba4cf6b1f29a186da18457a865b8e3209c8c5ed",
+            "sha256": "e30f3bf3a02cc134a630a85e13174c19a5f13e497475dd70d7ace1669f91d688",
+            "sha512": "46f116d2eb6276633fbc0e24766c9e4902feeb075262583435db72f35de9900d6907e2cf104dc5d5b0a72f3ecf07fc19a35ee2b98f39dd1addee3ce1b677bb51"
         },
-        "Win32OpenSSL-4_1_0.exe": {
-            "basever": "4.1.0",
+        "Win32OpenSSL-4_1_1.exe": {
+            "basever": "4.1.1",
             "subver": "",
             "arch": "INTEL",
             "bits": 32,
             "light": false,
             "installer": "exe",
-            "url": "https://slproweb.com/download/Win32OpenSSL-4_1_0.exe",
-            "size": 233691701,
-            "md5": "fa0a153743bf348b3868e3a89be462bc",
-            "sha1": "acd0504f552fb07c94926ac07eea55e9db8a89ed",
-            "sha256": "42917e337d859df9bf3a3a1273786914a8cc67d53883d931e8b3466e6eb071b1",
-            "sha512": "f2ca279f87320d515babbfdd32694130904badbae276368ba7b2c9ede7f473095a2d003a2fd34b5a857214b271967bc10632ec24ea72e8398839c9d402a61687"
+            "url": "https://slproweb.com/download/Win32OpenSSL-4_1_1.exe",
+            "size": 233971788,
+            "md5": "f2bb01d0a27abbe4dd6879129c336325",
+            "sha1": "d9c1ce6891790930ca023b13322f2e03fa372f7b",
+            "sha256": "13d2c36c323ff6b6f096ab52862dd8ec221b384a52c148216dcbfa39b4022955",
+            "sha512": "9839bb5a047255d67eedd6e678da47d6a5eb3cacccc4bf60a8da4a16d00c7d5cf3471f2f95af5822698b2aefed05b7e881ead097a6a4b19c123512b2a81be4ce"
         },
-        "Win32OpenSSL-4_1_0.msi": {
-            "basever": "4.1.0",
+        "Win32OpenSSL-4_1_1.msi": {
+            "basever": "4.1.1",
             "subver": "",
             "arch": "INTEL",
             "bits": 32,
             "light": false,
             "installer": "msi",
-            "url": "https://slproweb.com/download/Win32OpenSSL-4_1_0.msi",
-            "size": 233926656,
-            "md5": "750faae7daf636c55d19a5616ec63c6a",
-            "sha1": "fcb79b98b2b61f2923c3276dbb7b7e9d34318725",
-            "sha256": "7f24276fa56d10a0b619c6fda3a4cf8ffc28e6f687468e84e425413f09caf0f4",
-            "sha512": "e9508916cb5bdd05d7b6dbee7cef183ff4fdd9d6baf61e517391fc06639f9e9327cd9be2cccee494506e07a05d310359f57524f77a77cde64961f5fe74eb7124"
+            "url": "https://slproweb.com/download/Win32OpenSSL-4_1_1.msi",
+            "size": 234205184,
+            "md5": "214dcee801c46ca171a2c7311167bf1e",
+            "sha1": "c9840c13658f695d410d9db043b3be9ddaa1d2bc",
+            "sha256": "dad11d43e89f29b7562042b440eaa91a020eeb6fabb1c3807e661c36a6dcf5d7",
+            "sha512": "124097939fe65b91341b29299ef2a26b2aba1532783f38e745e623ba05171a54e0541c1913b41a26a43f08e4c5cac8466c09694e0dfd1ef71fcb502f5ca11f02"
         },
         "Win32OpenSSL_Light-1_1_1w.exe": {
             "basever": "1.1.1",
@@ -399,33 +399,33 @@
             "sha256": "58b05654d1b08c967fcaa7ad22660bb7c26537eb3d5593e4450e207d6445fdb8",
             "sha512": "c1acc8420ca789b13a29e0ca35d826b7a6759c730193313cf63471310fe0cd06ee252b0eb5a0e3b6ceaf5afc7a211694f24d0b08b7180fd55bc5ea51b2655e1e"
         },
-        "Win32OpenSSL_Light-3_5_9.exe": {
-            "basever": "3.5.9",
+        "Win32OpenSSL_Light-3_5_10.exe": {
+            "basever": "3.5.10",
             "subver": "",
             "arch": "INTEL",
             "bits": 32,
             "light": true,
             "installer": "exe",
-            "url": "https://slproweb.com/download/Win32OpenSSL_Light-3_5_9.exe",
-            "size": 4756649,
-            "md5": "e6673851eb786ae56d565fa8ba663a3e",
-            "sha1": "f9bffa11cda29955321e21e4a01dbd27ad11f28b",
-            "sha256": "304e9eb85e810ad45f25dbfc913ae08fca72e801d0e56cb0b90f5d57e237d6cf",
-            "sha512": "001c81e4183c8f1eb4d4407a51adc56df8717d36495422dac36190262f98ab03191da2ea42b016befc627e78beb079be69aeb16000ef52d96e201933f7235de3"
+            "url": "https://slproweb.com/download/Win32OpenSSL_Light-3_5_10.exe",
+            "size": 4761640,
+            "md5": "9612281178e9f088a553d3c90eb73c3c",
+            "sha1": "337dd7dab8a528fc3ec6fd08753afcbcaf541ec4",
+            "sha256": "ac7194937675292b06730d0420caf21721d9ec18db039dcd592b6a8058a33cbc",
+            "sha512": "ae8eda58e6d2d920ca1fddf0ae8c72ad167c14363537dda0ca8a6c9e676acfdf85bd72388aa37858b618001782b683fcc8930e9d93d308f33bf884fd98d70cc5"
         },
-        "Win32OpenSSL_Light-3_5_9.msi": {
-            "basever": "3.5.9",
+        "Win32OpenSSL_Light-3_5_10.msi": {
+            "basever": "3.5.10",
             "subver": "",
             "arch": "INTEL",
             "bits": 32,
             "light": true,
             "installer": "msi",
-            "url": "https://slproweb.com/download/Win32OpenSSL_Light-3_5_9.msi",
-            "size": 5013504,
-            "md5": "006fce8eb39241e1d98e63dc175a1e92",
-            "sha1": "3d2443da3f6aa7a65ec7830cda5c7b2b958f988b",
-            "sha256": "2f93c38965ea990ec162075bfa2efb301d0db3890e0983a010e674718d242f8b",
-            "sha512": "e48a3058a256f319cf0c8612fd10f357dd190f95a635aab8ec8f49a76b6e4ee116fa52c50ff56ff2c208059982c5e30fd3d26306ff2f85f008aa3126eac3b074"
+            "url": "https://slproweb.com/download/Win32OpenSSL_Light-3_5_10.msi",
+            "size": 5017600,
+            "md5": "eabcfd0456b3c0fdaa5791990eb27880",
+            "sha1": "e37cedbe94dd648aa16bdbd3bcc608d4487124cf",
+            "sha256": "1bfc1bf5fef9c60e3c89ec32a7b24ef6171a03a83476067e12724d107f916f08",
+            "sha512": "07d811a4beab6ca7c441894513bb2b3250e5640baab53741c9bdae6a7ceb71a127b63a357059797dd5d601da668bb0b9fe2243e0e8f7524f6f4ff88901ad4664"
         },
         "Win32OpenSSL_Light-3_6_5.exe": {
             "basever": "3.6.5",
@@ -455,61 +455,61 @@
             "sha256": "37d95730bf6a9b2bee43bd8e2c8f2da4d0f8dfb4ed41310909e11437619d1f16",
             "sha512": "58be869594c9215fb310dfad1f3f4be84348a76d0516ba35659aa53487cd21ba2ce05238db604b5152986b61e38307e8b263a1d7afc04a5c6510eaf5224d7841"
         },
-        "Win32OpenSSL_Light-4_0_3.exe": {
-            "basever": "4.0.3",
+        "Win32OpenSSL_Light-4_0_4.exe": {
+            "basever": "4.0.4",
             "subver": "",
             "arch": "INTEL",
             "bits": 32,
             "light": true,
             "installer": "exe",
-            "url": "https://slproweb.com/download/Win32OpenSSL_Light-4_0_3.exe",
-            "size": 4712234,
-            "md5": "a4c86ae88429a8f51faf7cf0cf4de6e3",
-            "sha1": "975f5849c025b89965ec348d928822ee6e242fed",
-            "sha256": "b7da526efa65a78353a1da7a6a6b08f40fa8c82fea64737d423f75b3ec42a775",
-            "sha512": "ed90150e422fb70d460460f884d5ba53d7a14e93c6237a9e73c789481176103d18b610b39c404728b7538679f3dbf8241dd8239077dc048fba4190caa71adcca"
+            "url": "https://slproweb.com/download/Win32OpenSSL_Light-4_0_4.exe",
+            "size": 4723266,
+            "md5": "a249b65a451e5291619b92e18a82646c",
+            "sha1": "8d1f4fd121d4d240d7564c9e4b1b3ef8f9e34b7a",
+            "sha256": "35e973a07762cd2a165193f27582b28f46640f266900a965b457909fdcf5386f",
+            "sha512": "d177b87ce72bd5059e1f698fd25a3827b2599f906ce13842e59214c1f03174dccd2c9c8074be6b6366779f9651947841e1e72682013e7a36a06bee8ba3f941f4"
         },
-        "Win32OpenSSL_Light-4_0_3.msi": {
-            "basever": "4.0.3",
+        "Win32OpenSSL_Light-4_0_4.msi": {
+            "basever": "4.0.4",
             "subver": "",
             "arch": "INTEL",
             "bits": 32,
             "light": true,
             "installer": "msi",
-            "url": "https://slproweb.com/download/Win32OpenSSL_Light-4_0_3.msi",
-            "size": 4968448,
-            "md5": "1d2187e6463fc1b6365231945dbf2f57",
-            "sha1": "77397439ca4c1395dbaa3cc77bbd8974f22fe57d",
-            "sha256": "ed0ac9dd81889aa43daf9d05385e2933a46f1500808a70f8bd6a78ef7b124012",
-            "sha512": "0cb97cb2d77444cf00d3fe3f407680df99e9f3dae102fedf6bcca77459af8f45795327af02f770aa5a357ceaf8df23006e025ed66fcd49f4ad06933d3ec1b0ef"
+            "url": "https://slproweb.com/download/Win32OpenSSL_Light-4_0_4.msi",
+            "size": 4980736,
+            "md5": "be749e843f074f35ea925576ffad1a6b",
+            "sha1": "1a485aced55af52ec2218b5554152d8e27c64afc",
+            "sha256": "3bcccf8ebe7dc720df035111129a3d2957d330be658478d7e06c627118e50c0c",
+            "sha512": "b37122018455a0bb6168dcec160cb4ec3aeec2d7ea45811fba530bfc9b55a026fd66870ed394bd7a5a1bcec6566134c792b97819b985129980f86d72c5a0133a"
         },
-        "Win32OpenSSL_Light-4_1_0.exe": {
-            "basever": "4.1.0",
+        "Win32OpenSSL_Light-4_1_1.exe": {
+            "basever": "4.1.1",
             "subver": "",
             "arch": "INTEL",
             "bits": 32,
             "light": true,
             "installer": "exe",
-            "url": "https://slproweb.com/download/Win32OpenSSL_Light-4_1_0.exe",
-            "size": 4857774,
-            "md5": "a4d49dc0784b3778c21bd561fb587f94",
-            "sha1": "594accdee71aac0597afae8fa7df88e9ee54b7d5",
-            "sha256": "c09a9f04955e1b711424ec5b0236b064ce53bd20cd8c9ca7de1c9687ec8bd850",
-            "sha512": "f8d9cc9cfa6955dec3cc5cbe3306f9972902d77e631041564f694e21b38cb09a9756bd9151fdc6ba99d19889667bf7f78fc4e2f65c728c129ad9d2ba3e53f6a7"
+            "url": "https://slproweb.com/download/Win32OpenSSL_Light-4_1_1.exe",
+            "size": 4869501,
+            "md5": "834c6bdc09106b65708ac3851e4b6cf3",
+            "sha1": "3271d41396e74ebe6aeaf80cb24f56087086f963",
+            "sha256": "8616a2bce36a3e7c3df885ae82a6d47f417e24a28deac4e238d4549f1b305277",
+            "sha512": "675eff1d79b32df321483961aa79d313dd416f818d8b7167f071749286376dce30423791bd082541ceaf2fee03dd6ddf3039827d5442c67c15d6b06285a120bc"
         },
-        "Win32OpenSSL_Light-4_1_0.msi": {
-            "basever": "4.1.0",
+        "Win32OpenSSL_Light-4_1_1.msi": {
+            "basever": "4.1.1",
             "subver": "",
             "arch": "INTEL",
             "bits": 32,
             "light": true,
             "installer": "msi",
-            "url": "https://slproweb.com/download/Win32OpenSSL_Light-4_1_0.msi",
-            "size": 5111808,
-            "md5": "af02c5391229d7fc5a8c7e07ac12a093",
-            "sha1": "87c61f26d7955fa90e34b015811ed9ec3da8a54a",
-            "sha256": "66b29a9acdb2f96bca3bbb635b97cafee36153db9092cec1211c63325ae87220",
-            "sha512": "93fb7ee352fa84c5f996213b3d40548a68bc23a4103d80b03a98e8d858147bfd03e1194efe5e1092fb461f26ac04ebf945b3763cff9dd5ed170d2fd62677c58a"
+            "url": "https://slproweb.com/download/Win32OpenSSL_Light-4_1_1.msi",
+            "size": 5124096,
+            "md5": "5f8aad36d7c3c574b1deb44ec49659af",
+            "sha1": "73359f820eb9d9c93045888e2590e4c28c8845b6",
+            "sha256": "93688fe760877e55ba6fe4745aea43b50d7a918d051b3f274c12f5c2ed1716a1",
+            "sha512": "0414a0fb5b1a7dd5402ac4d569040a0830d06657144ec6a30b6ab35f8259496d32a6ac29a0bbe40afebcb5265fa6fa4d84327f0f2a4f0984fa0995833fab0146"
         },
         "Win64ARMOpenSSL-3_0_22.exe": {
             "basever": "3.0.22",
@@ -623,33 +623,33 @@
             "sha256": "f6fbacb5b13bf195da40e7f056a3b15e6fe0092ab87426a4dd043a3a9e6687cf",
             "sha512": "43652f65c943a8366c2782631d408f0a8ed0b5f7b009c7a74cc16aeaf72038f9985b23aecbad49c6c0bb07073c6276a197c91c67dc9ec5a9cb123218bdb9c64e"
         },
-        "Win64ARMOpenSSL-3_5_9.exe": {
-            "basever": "3.5.9",
+        "Win64ARMOpenSSL-3_5_10.exe": {
+            "basever": "3.5.10",
             "subver": "",
             "arch": "ARM",
             "bits": 64,
             "light": false,
             "installer": "exe",
-            "url": "https://slproweb.com/download/Win64ARMOpenSSL-3_5_9.exe",
-            "size": 252643869,
-            "md5": "aa8abf512180f12d53cc83c1edccba1a",
-            "sha1": "36037a432a9428c3389ed01a327a9835f97c768c",
-            "sha256": "9c22cbd16c9f3238e4a0a7cad93c4d4e796f2f778193ef462f7ef70a4b52d31d",
-            "sha512": "0a4ca8c7f1f9a473b3e89e7dc569e44b7ef03b112b6397a626df93065ece76a3db27fb17b03531184c25b848a3ce366b2e9032a42ccfccf56d4ad040727299a7"
+            "url": "https://slproweb.com/download/Win64ARMOpenSSL-3_5_10.exe",
+            "size": 252983424,
+            "md5": "ba0c48d3a23be9e109bd2dc4ef217486",
+            "sha1": "98fd1019fa02610f48ba7bffa1ff988114323228",
+            "sha256": "3ee69b727920a093bb77bb5d4159bd15c8107244e7bf1c29c46d16b4ead2cb6d",
+            "sha512": "9a3a02ed43ae76e08a250751b2999c2ca2d921e0fea30a5cfab1bb36327041ad2b62f048b50ac1b35cd8c6a7a2f1b070abc9370fad11c01d38f8f7623ed44199"
         },
-        "Win64ARMOpenSSL-3_5_9.msi": {
-            "basever": "3.5.9",
+        "Win64ARMOpenSSL-3_5_10.msi": {
+            "basever": "3.5.10",
             "subver": "",
             "arch": "ARM",
             "bits": 64,
             "light": false,
             "installer": "msi",
-            "url": "https://slproweb.com/download/Win64ARMOpenSSL-3_5_9.msi",
-            "size": 252403712,
-            "md5": "929a831689a47a09edaf6a63b9986b38",
-            "sha1": "c649541e4cbb8696b2ed294c53b9068514d47853",
-            "sha256": "9822359b53cd1256672c5f22ba177f15d0045b6323a988b874c36ae629bc8333",
-            "sha512": "8365f0371068738ffc2fd527b16d5baa08d6e3943c78f147d70dbd7982fac2a697a8c7baadde265e1a44127a84324ec0981b6f9c291a318dd6b800b5f209a37e"
+            "url": "https://slproweb.com/download/Win64ARMOpenSSL-3_5_10.msi",
+            "size": 252739584,
+            "md5": "bd8771559f70691f77dbc1875be20872",
+            "sha1": "ad2ecb7eb0ca628ad42def7008ecec233ef2ae51",
+            "sha256": "a50585368e8fb38f320003b977262cd86bec292e878e8d82a6bf72fd19db6f21",
+            "sha512": "686bd4004eba98b8c8bc57362d000200070c54cde02d50a96242e72474aec6ad497406c64630ca61e97cdfd266315ee0cff427a41927297a23bcf72e178e1711"
         },
         "Win64ARMOpenSSL-3_6_5.exe": {
             "basever": "3.6.5",
@@ -679,61 +679,61 @@
             "sha256": "4e73c983ca9787e8918c5a83ba924984a6ac4c213b0f5120a9fe08865b5268b2",
             "sha512": "e3ef3d0ac04a29ede0e8982eb5b903cab930f61a73a902236ece2d2025d5499946526d439d3e9dce2c1ba01227a2bb894f21ac903cbfe03bec67514a4a850f75"
         },
-        "Win64ARMOpenSSL-4_0_3.exe": {
-            "basever": "4.0.3",
+        "Win64ARMOpenSSL-4_0_4.exe": {
+            "basever": "4.0.4",
             "subver": "",
             "arch": "ARM",
             "bits": 64,
             "light": false,
             "installer": "exe",
-            "url": "https://slproweb.com/download/Win64ARMOpenSSL-4_0_3.exe",
-            "size": 230228794,
-            "md5": "ec0977206c322f2cedc895de632fef18",
-            "sha1": "0166e560148c3d9f21562e501ef59046b6b53472",
-            "sha256": "afc177200938f34948b50e9f771205672dbe7086ea483122274b9ccd7085c9b9",
-            "sha512": "2d9b714664d2798735673bc61a7b0438ef7b42fa62ec221bcdcd537fbc42afe9674df68aea6f79d76c8cdcdb556f266edb0f366f8aa342d8087d2be049cd1d09"
+            "url": "https://slproweb.com/download/Win64ARMOpenSSL-4_0_4.exe",
+            "size": 230601604,
+            "md5": "4e6ee99f34a8976d60f2220de7ecbb60",
+            "sha1": "7088d31cb0bfbf59023a052ef0983dcd8d305ae3",
+            "sha256": "dbd766aa6fff1cbfd0aa7827044224d95728adfc5aa5a9c4cedcdc669f1399a5",
+            "sha512": "94ec01886fbea90b764018457a043c337c88c1078feca9e50b15235b232db441b8cb5d70a3e6d6faaa62a9100aa3f268a1829d64b226c46b075ed9c294144b19"
         },
-        "Win64ARMOpenSSL-4_0_3.msi": {
-            "basever": "4.0.3",
+        "Win64ARMOpenSSL-4_0_4.msi": {
+            "basever": "4.0.4",
             "subver": "",
             "arch": "ARM",
             "bits": 64,
             "light": false,
             "installer": "msi",
-            "url": "https://slproweb.com/download/Win64ARMOpenSSL-4_0_3.msi",
-            "size": 229953536,
-            "md5": "7d659d46a6a082d73cb2aecbbdfc4012",
-            "sha1": "812c773bb944ae38576cc9975ea90508999e5aa1",
-            "sha256": "5a75c43c1d9a4fbffea914f8af810cf64c8e55d675a2d741f478d34b742b3122",
-            "sha512": "822d486dfe8acc5ea146a5541504153ac2a4ab6b702ad7564a05848d46bd5d9487a898eafd325aebb9c80acc2adbe358a9278b0d0e1d008d97f8adf99065c2fb"
+            "url": "https://slproweb.com/download/Win64ARMOpenSSL-4_0_4.msi",
+            "size": 230326272,
+            "md5": "2b4471a605e2d7810a0406aa5b43cb81",
+            "sha1": "d81b60503c4b2a6a49f784838350cba7cd9f11e0",
+            "sha256": "ddc45542c4af0bb262881e97db1f1dd56b4a6ba6b4516dd1da01436a0f96ffd7",
+            "sha512": "64edfe7cfba06589d419bc3e6501f7c8cd81c4cdc67e1b27e0cd13a870b2caf621ed1f40998f0303ef167489d4a350eba942af80913d8481ef79d140a45942b0"
         },
-        "Win64ARMOpenSSL-4_1_0.exe": {
-            "basever": "4.1.0",
+        "Win64ARMOpenSSL-4_1_1.exe": {
+            "basever": "4.1.1",
             "subver": "",
             "arch": "ARM",
             "bits": 64,
             "light": false,
             "installer": "exe",
-            "url": "https://slproweb.com/download/Win64ARMOpenSSL-4_1_0.exe",
-            "size": 281877843,
-            "md5": "b71054e8a08b04d9682e597cc56e8fb5",
-            "sha1": "3d6e8b2da879ba8896d49c596f61be14669905be",
-            "sha256": "b47929acfe205f9f82fd261fc80ce792741dae875f0f8d8ca36b9112867d2604",
-            "sha512": "49e4e8a974f81d324c4ecb65a9f563c494cb99c662ba58cbd8c163f887cde47974d1f11d037611782ae1174184ee446a9bf84be995e1ee705757ebb3f16fd8ce"
+            "url": "https://slproweb.com/download/Win64ARMOpenSSL-4_1_1.exe",
+            "size": 282383305,
+            "md5": "633cf4b9f494e43b35149441a15a9b88",
+            "sha1": "1d784f5f5a8c63eca7cd877d14c886e28aa95bed",
+            "sha256": "dd5c4cfd54935e93b4f5f17c1aab3fa174c42bf71580dcf8d8dbafc08c55d57d",
+            "sha512": "92b036bc19b4a51add6341bff75b945ce1fd27550b2c7478e2a37bf4dcb72c884ea0e0b38a3d1926ce43aac0d64d2167fd1bbc8d5151f0bfa19c7a67f0ff4eaf"
         },
-        "Win64ARMOpenSSL-4_1_0.msi": {
-            "basever": "4.1.0",
+        "Win64ARMOpenSSL-4_1_1.msi": {
+            "basever": "4.1.1",
             "subver": "",
             "arch": "ARM",
             "bits": 64,
             "light": false,
             "installer": "msi",
-            "url": "https://slproweb.com/download/Win64ARMOpenSSL-4_1_0.msi",
-            "size": 281604096,
-            "md5": "9c7e19f6e74d5522d49bde12296d3e08",
-            "sha1": "6c0235d390ea243dd2bd64962fca47b79fcc3912",
-            "sha256": "86623d6c0af87bddacb88c615a5631a76aa99633cef764a6a3a384fe40bfc558",
-            "sha512": "6e2a8dc431095c21ed3a7fd4f2290e67b00f9b16c5d190d0c790a8a068088086a439a6814044dc9bfb5a0ce2c01c0f4895979958299bc5f844962c4de7f22214"
+            "url": "https://slproweb.com/download/Win64ARMOpenSSL-4_1_1.msi",
+            "size": 282107904,
+            "md5": "104ffa3a2da446c89817e76e7b57692e",
+            "sha1": "a1edb6887018d22171d2288a95815c9851561151",
+            "sha256": "7b5e8b4eb3f1799dac9850adf8d19686bbfaa66e3ba958d822aeebb6ea0ca516",
+            "sha512": "eff0875e7d7f710daf949f64ed55e6add82a9bbc1168628fc3da5ce07fe9c2567a45501864951c8e9490b63cc919e05294c3e59d076c7ace24a93c821a5a51c8"
         },
         "Win64ARMOpenSSL_Light-3_0_22.exe": {
             "basever": "3.0.22",
@@ -847,33 +847,33 @@
             "sha256": "d2a4a1719d136d13d892f9d301e65a0a69e797aaf6b05889504cbaa752065d13",
             "sha512": "c1cf279dcbabb42ce2ab17ec81338b1cdec164497fd7b0838c250c457d9430b0791ad4aa89d1e1de13f83770e5cb7a5976dcb6515d87d5211edaee007fe52fd0"
         },
-        "Win64ARMOpenSSL_Light-3_5_9.exe": {
-            "basever": "3.5.9",
+        "Win64ARMOpenSSL_Light-3_5_10.exe": {
+            "basever": "3.5.10",
             "subver": "",
             "arch": "ARM",
             "bits": 64,
             "light": true,
             "installer": "exe",
-            "url": "https://slproweb.com/download/Win64ARMOpenSSL_Light-3_5_9.exe",
-            "size": 6674469,
-            "md5": "8dabf8c70cca0db4cda091ce58751bb8",
-            "sha1": "a0b6b2c32b9d2af4c08fbf1b545de24f1107dff3",
-            "sha256": "d9d58455b6aaa314d23cb0b52ba588d0afc75b7f8b371181c4616cd3c9351096",
-            "sha512": "60fc95207b24b5e89a27b24febef0cd87373497218a637c7ea8f226b297105884146bc274b79293846d03becba5d40cba2ef4ed71f29c3ab4b77977b4987680b"
+            "url": "https://slproweb.com/download/Win64ARMOpenSSL_Light-3_5_10.exe",
+            "size": 6686716,
+            "md5": "bdd3c1312e6149a20780154e683ee5ad",
+            "sha1": "83120f350d42a59b343334314351c725976965cc",
+            "sha256": "73291709b9a45e097699d9c248cc9b2a83ade7aaacc2d4334513b021f760fd31",
+            "sha512": "25b4e07815cda7144b3b9a48f18d9725da017e538f2400c7b664f2b977bc08f9cefbe062df999ad71a84c4cffa4297bec274550b1305f7875e73f4421fbc2978"
         },
-        "Win64ARMOpenSSL_Light-3_5_9.msi": {
-            "basever": "3.5.9",
+        "Win64ARMOpenSSL_Light-3_5_10.msi": {
+            "basever": "3.5.10",
             "subver": "",
             "arch": "ARM",
             "bits": 64,
             "light": true,
             "installer": "msi",
-            "url": "https://slproweb.com/download/Win64ARMOpenSSL_Light-3_5_9.msi",
-            "size": 6451200,
-            "md5": "2870d24140e0fc19ae26f41559ae515c",
-            "sha1": "e4d1914727935e376568ab1afe01176e08415109",
-            "sha256": "7ef282ac1f795dcffd14e3d47e5ae6c5ebefbf54e3887a680d621a1e0fcf145f",
-            "sha512": "d42fbbc3f2eb41a4cbd507290dfae43146d65f67470ba096290b652dc64fdfb601ea7d16ab7ce6fddd93527723b37516d52958db435700834f676be65d02155c"
+            "url": "https://slproweb.com/download/Win64ARMOpenSSL_Light-3_5_10.msi",
+            "size": 6463488,
+            "md5": "66d71852c24796ae3d98361e190797f4",
+            "sha1": "d4ad09f5e09a63d40a674163f16e72c7c58f2f8d",
+            "sha256": "95d63619c97df776e31b9ccd84f8a6d3ff5637a7caa29e536e906f9d98a4e0a1",
+            "sha512": "224348c2f6d793eb03111eded57c7472881c457a5a7ecdd929074f0bdb51568f75a6af28510bd9bb47b24b1367810e01a3ec115a2f02e4f0404ece88aceced67"
         },
         "Win64ARMOpenSSL_Light-3_6_5.exe": {
             "basever": "3.6.5",
@@ -903,61 +903,61 @@
             "sha256": "ddf63fae82330de68dca775de2c645f9680f802d38f704ce85f4ebcdf130a954",
             "sha512": "34ff5ede587a936bcad6ade2c362929583012f99b8a5aaefb0b5bbcbcdfd34f6acc030a1f9a791970dd90d1c08349b7ccf58488825255cf4007737009becc6e0"
         },
-        "Win64ARMOpenSSL_Light-4_0_3.exe": {
-            "basever": "4.0.3",
+        "Win64ARMOpenSSL_Light-4_0_4.exe": {
+            "basever": "4.0.4",
             "subver": "",
             "arch": "ARM",
             "bits": 64,
             "light": true,
             "installer": "exe",
-            "url": "https://slproweb.com/download/Win64ARMOpenSSL_Light-4_0_3.exe",
-            "size": 6972992,
-            "md5": "58583e3aeee5c060774a8f56a1e05f71",
-            "sha1": "983c44e21ffd1f4f92e3d3e97054005116fc586e",
-            "sha256": "da50b677172b15d7bc970124a3a50c08d5601be2f7da892955d5f96bd4b02efa",
-            "sha512": "d5a8127fa36db3b25cd8c78513eb3271048c9adcf79c515403439c4e0b05e31804f5b53538966da5713310e9ae344e3d476ba291e22389ffad8695a355014bfa"
+            "url": "https://slproweb.com/download/Win64ARMOpenSSL_Light-4_0_4.exe",
+            "size": 6987594,
+            "md5": "3a3c845118efcd315ed9095f32c8e3ed",
+            "sha1": "4dbea26c55bfb777df6f19414790766f7eea0c1d",
+            "sha256": "8081c146594854a3a724e3901d1c2f3689c35043e001f56a4fd3277853dc40e0",
+            "sha512": "c6ebf6e8272495227d42fb3ee61866a067d4e371151b7ec56c34416b9bf72064e285950aefdbccfd664c50f9c27b81b8584b2775694178bddc976d420e5190d7"
         },
-        "Win64ARMOpenSSL_Light-4_0_3.msi": {
-            "basever": "4.0.3",
+        "Win64ARMOpenSSL_Light-4_0_4.msi": {
+            "basever": "4.0.4",
             "subver": "",
             "arch": "ARM",
             "bits": 64,
             "light": true,
             "installer": "msi",
-            "url": "https://slproweb.com/download/Win64ARMOpenSSL_Light-4_0_3.msi",
-            "size": 6733824,
-            "md5": "4ec30890385b6af3a072b0d6f2eea98e",
-            "sha1": "fcdb5ec92dc678f86d8176c3e373aa27869bc3ce",
-            "sha256": "da3c8e07b58f3b43a03179ded4ad2ed08efd1101c6e7bdb1b96681f03b4c9e53",
-            "sha512": "aef01684c6ded1cb484ba990b70f4a6255498a0776c334681e25b39efa6220642023bccaac4d170cc3e0876540b5ba4b119ccb820a248ff3028fbfca920091be"
+            "url": "https://slproweb.com/download/Win64ARMOpenSSL_Light-4_0_4.msi",
+            "size": 6750208,
+            "md5": "587d4765d949682c66c780d23e0c50aa",
+            "sha1": "c44dd621a8b131c3240ce1921517a741f8a5beb5",
+            "sha256": "e551b6d60365d0d115e18e2f38822316b0edba3bd57962329cb55702e6501942",
+            "sha512": "97072b74047d6c12897c4cc070086a6769db9e5969df536e4d50d46ec113f3e25772505439220ba0d8674bf9202f4e543fc1c393ddacffccbf7550a3c5188b56"
         },
-        "Win64ARMOpenSSL_Light-4_1_0.exe": {
-            "basever": "4.1.0",
+        "Win64ARMOpenSSL_Light-4_1_1.exe": {
+            "basever": "4.1.1",
             "subver": "",
             "arch": "ARM",
             "bits": 64,
             "light": true,
             "installer": "exe",
-            "url": "https://slproweb.com/download/Win64ARMOpenSSL_Light-4_1_0.exe",
-            "size": 7177309,
-            "md5": "f64fb578e12c22c7e524e8cc131a7c7f",
-            "sha1": "8a8072ff3e0df5e35a992826ababc183e07ca47c",
-            "sha256": "c8c78294710f7dced49f125d5f2d9b9892789c8dbab44aa41b32de9c9793b968",
-            "sha512": "1ce38228060df398985cb055879a3d8fc57b01d81458eda722d9806d1c3168a6a30a2108f02dcac4515ffb5cbb34729f35677df79acf16b2bcfc8d0421d9cce1"
+            "url": "https://slproweb.com/download/Win64ARMOpenSSL_Light-4_1_1.exe",
+            "size": 7187792,
+            "md5": "5a052a5d58691a6c8cad85573aab6973",
+            "sha1": "d27b6ac8874c3ac2b99e1bd8f69d9002766f8ec2",
+            "sha256": "21d06270956589e1f0cdb91ad2b199b978d97c3dab887c3fd538b8aa72f342d6",
+            "sha512": "303484cdc9f595e4629ba9de2ebb4a4504145ec673131acef246f3d6d7b414593432de98005ffa0c9044e90f71dfd9bb948105d50745db17e789941f42221de6"
         },
-        "Win64ARMOpenSSL_Light-4_1_0.msi": {
-            "basever": "4.1.0",
+        "Win64ARMOpenSSL_Light-4_1_1.msi": {
+            "basever": "4.1.1",
             "subver": "",
             "arch": "ARM",
             "bits": 64,
             "light": true,
             "installer": "msi",
-            "url": "https://slproweb.com/download/Win64ARMOpenSSL_Light-4_1_0.msi",
-            "size": 6938624,
-            "md5": "70fce9443d03dd7bf211209329720713",
-            "sha1": "cb43999b6d2ff63ab93fa0ec42e44c18ecffdb6b",
-            "sha256": "3718e10b3b3cecbb8b395cf32b98deb0671093103cc0a40a062c352c82505963",
-            "sha512": "c6afbe12879354b2fea4263516cc218468b63f53c32c066d408335cc6110794e40888d1a22489006d6d08e273dc8b783372cd0fec8afef50c082f2b0696e4198"
+            "url": "https://slproweb.com/download/Win64ARMOpenSSL_Light-4_1_1.msi",
+            "size": 6946816,
+            "md5": "6b431b0053458ff947daa2399a0adc14",
+            "sha1": "d1d74073a9890fe4d5139a4fafb54a84720eac0c",
+            "sha256": "0cfed82d0571ec3b9f61eccef9eb6256d3177e3a4046519811da04432d06ef08",
+            "sha512": "63398b7ccda3779c747d098dff4975d09db9b2650b5846ed3542a154ead30e7116d338edb3527adb1c36a9bd8df305817cb2ed84b53d528380375f8ac6d04baf"
         },
         "Win64OpenSSL-1_1_1w.exe": {
             "basever": "1.1.1",
@@ -1099,33 +1099,33 @@
             "sha256": "4500bf849a50f4ef2bb653ef9258bbaa3cd1f5b70eb0f12e69e3d851881e9faa",
             "sha512": "7804bc4e6f1a863a580e6bd0a14b0256c65c079ca658477fdf98b8fb5e0d75f5d823d0d65da6a463e0b46fad1df09fa977f07ac66eaeab13e5bbba7f5cba8f44"
         },
-        "Win64OpenSSL-3_5_9.exe": {
-            "basever": "3.5.9",
+        "Win64OpenSSL-3_5_10.exe": {
+            "basever": "3.5.10",
             "subver": "",
             "arch": "INTEL",
             "bits": 64,
             "light": false,
             "installer": "exe",
-            "url": "https://slproweb.com/download/Win64OpenSSL-3_5_9.exe",
-            "size": 297484663,
-            "md5": "6360084657e6dadb70192da9697f816a",
-            "sha1": "737816ca0de39844f3833010405735d52edb41b7",
-            "sha256": "5fe338c81d62515df7292f16542a0eef2a29db3efc023cd5a8c08ec3c97027ae",
-            "sha512": "3619a0bec9912e8d67b98fbc9a9793b44d20c2748ad55a65581e2e93429119f55befcf4ee11e1acc02f8afcc82950bd648ff03b68e4b393ebae0d319e19203a5"
+            "url": "https://slproweb.com/download/Win64OpenSSL-3_5_10.exe",
+            "size": 297722332,
+            "md5": "0233a0dfcfc544d5c12736f78479a485",
+            "sha1": "6a1f39326b4ecd8c2f04c191f2a6ddc49ec1cb18",
+            "sha256": "82b2733923963de7082a91d81500f9554b9eb892d80a31a2d7e5cb82ba5dbbdc",
+            "sha512": "66520260ea719efe87caa6e5ea09562cc15f085524b39c8dfa7d282930402e56824fdc113c37c6512e3eab8c21ab32b4cb552dc3a97b58ad4e3468cdf400f50a"
         },
-        "Win64OpenSSL-3_5_9.msi": {
-            "basever": "3.5.9",
+        "Win64OpenSSL-3_5_10.msi": {
+            "basever": "3.5.10",
             "subver": "",
             "arch": "INTEL",
             "bits": 64,
             "light": false,
             "installer": "msi",
-            "url": "https://slproweb.com/download/Win64OpenSSL-3_5_9.msi",
-            "size": 297603072,
-            "md5": "f88ad2a2360e9ca2c87b8ebb317e42bb",
-            "sha1": "0b684071b52a59eac6bd78c27c173d473418daab",
-            "sha256": "6e6eb6fb9531c3aebed9ff4655758a67e578d32a72d091ac7f5794caa83bfcc2",
-            "sha512": "4d3bb6f2a7655c0dd49c2038b0b5badb96d6ebd6a630a462ae33a10e4211df993917b626459ac4d4ed08e2b04b42b00a47c169be63d17c050958ee817d0a8a22"
+            "url": "https://slproweb.com/download/Win64OpenSSL-3_5_10.msi",
+            "size": 297844736,
+            "md5": "691a40426860956083ac3eb1053be830",
+            "sha1": "689451eddc1fbe583c2671bd8d2c23f5ead77309",
+            "sha256": "de2ed29c29fc2ad9ebfc2dc8cc76f1e4a4c413a265e49bec2532b49f21719042",
+            "sha512": "04dd0fe91bcddbd0af2cdbc3a3ed0696a5ee5c0683a6966e05e253adac2100b80fbfb17432d22cd65c24e652d8645f603b9d0a54915140d8ab79b2c0437caa5d"
         },
         "Win64OpenSSL-3_6_5.exe": {
             "basever": "3.6.5",
@@ -1155,61 +1155,61 @@
             "sha256": "002aa8442484cadb4e78841e67671f91a1eda78a63cf0837221dd33b726edff0",
             "sha512": "b1d1626f896fb9b1823126ae7e1bd44cc7ac57d03531f532cc3076a18aae0ba1195e25186c08cb48e4b1d8048dc8a4d537ba680f8179b977b2c7d1e5893caa21"
         },
-        "Win64OpenSSL-4_0_3.exe": {
-            "basever": "4.0.3",
+        "Win64OpenSSL-4_0_4.exe": {
+            "basever": "4.0.4",
             "subver": "",
             "arch": "INTEL",
             "bits": 64,
             "light": false,
             "installer": "exe",
-            "url": "https://slproweb.com/download/Win64OpenSSL-4_0_3.exe",
-            "size": 263284967,
-            "md5": "21ec9ba6c417077654e31f573401e8ba",
-            "sha1": "b3598bdaaf2f50d8ad84a5ba9061bdd50ed22419",
-            "sha256": "0f5436092d1303db9052d3c114fbc6326abe0276861619e26da5156ddf7ca087",
-            "sha512": "b694ea7116d1271461efcb0a764e6e85721553dae28c7f5e57b81c24032055539f0486b9be26f0cb44241bde6f87253501c0d4ebb361750f3c2286a22e1a32b9"
+            "url": "https://slproweb.com/download/Win64OpenSSL-4_0_4.exe",
+            "size": 263590684,
+            "md5": "ea9a99350fabba35a6ab8af5f62ff39f",
+            "sha1": "a6f4e37d3e2dd5b288f07030531ceb0096d0d032",
+            "sha256": "b9f26833ff92ba4766949bb42582d300623255237af4c71a34de832c079a961a",
+            "sha512": "83e19a144c1a212a4b759154a8b5b29141dba8e45a73a05ea7df08df537ee7cb14755f77ccd03ba92455e4fe491118974cc6cb447aed7ae12a06a745b21799f8"
         },
-        "Win64OpenSSL-4_0_3.msi": {
-            "basever": "4.0.3",
+        "Win64OpenSSL-4_0_4.msi": {
+            "basever": "4.0.4",
             "subver": "",
             "arch": "INTEL",
             "bits": 64,
             "light": false,
             "installer": "msi",
-            "url": "https://slproweb.com/download/Win64OpenSSL-4_0_3.msi",
-            "size": 263385088,
-            "md5": "86720fdc07361c1d907c67295a900487",
-            "sha1": "83f4c94c77520a4d45d3374bcfcecb3b0b6a0bfe",
-            "sha256": "43f6895ace409b9bed115431221a6ed17d0754dcb2d8d8a149bafa20fa29c7ad",
-            "sha512": "b3351c27b492110ef298166468fff7958a3eceb36f6c4d0edd7691c03e188c6b0630c4c04ffaff9b952f881824ed98c998d98b9302a09583c86432a2ed6adbec"
+            "url": "https://slproweb.com/download/Win64OpenSSL-4_0_4.msi",
+            "size": 263692288,
+            "md5": "7443505a2df6898051fd394e60578d8a",
+            "sha1": "772a84321f9f0b68ff717e4e74dc7e09d0a5d9bf",
+            "sha256": "e89fef0edb3ca4f74c3d31307807b39531ecd07683a9d6a288ac0bca5111c233",
+            "sha512": "5779ad0c3e40abb9f070b6e0cbac8a79d52e5c93c1e51da56db8353faad90f3ce58b778087a792b68a1525cd2486b31a88a5049cd2b00890ea4be33f8b679c89"
         },
-        "Win64OpenSSL-4_1_0.exe": {
-            "basever": "4.1.0",
+        "Win64OpenSSL-4_1_1.exe": {
+            "basever": "4.1.1",
             "subver": "",
             "arch": "INTEL",
             "bits": 64,
             "light": false,
             "installer": "exe",
-            "url": "https://slproweb.com/download/Win64OpenSSL-4_1_0.exe",
-            "size": 326287747,
-            "md5": "09626d3df154e8244ab2758805f8effd",
-            "sha1": "79570ba02adf12a2d6d353577c9c3cbd1ca5c6e1",
-            "sha256": "c670e809bb7dae85c54bcf734d4981d1523f1cb1b6b77947ac3e5df46ff1ca48",
-            "sha512": "38199f24d65f32b5f89212a1bb5ccb268603e5cca12bb03aebd7ab920a7e6acef0da2ccc814663c971338bce2c34b096f1e20f181651acf0edf39a8203bc2f1d"
+            "url": "https://slproweb.com/download/Win64OpenSSL-4_1_1.exe",
+            "size": 326730171,
+            "md5": "eda0eb17951fe5a97f00d87f5a9a22ba",
+            "sha1": "b4920a5bfb267028801e3d72cb400e6a1a46e71a",
+            "sha256": "e3a54837735bdab319ab46de7a3473dca6ad1d8efcec12065b48034557ee6f79",
+            "sha512": "24d24cc156361add421eab1b9d5b4c1a5d25eb8f86303a8c5c319ddcc95daf7393b074e3c54fd0bfea8fe33897d3f319f12c8dcf43ffe911119a51d9c663a81b"
         },
-        "Win64OpenSSL-4_1_0.msi": {
-            "basever": "4.1.0",
+        "Win64OpenSSL-4_1_1.msi": {
+            "basever": "4.1.1",
             "subver": "",
             "arch": "INTEL",
             "bits": 64,
             "light": false,
             "installer": "msi",
-            "url": "https://slproweb.com/download/Win64OpenSSL-4_1_0.msi",
-            "size": 326348800,
-            "md5": "4a7275e32b4842493e0390c7f1b42e2f",
-            "sha1": "575c69f80e426b03c1da68a9d49fd24a5c549b4e",
-            "sha256": "42e47b1292787040eb56b54fc62b16d3c5e3eb85fdcb88f213a8d02f2148bc52",
-            "sha512": "044895ecbbd9d746fad1517d85a9a8e50fad465911cfa786038d65283faed00862486bab7a29a5dddde1dd65cf2018da198b522accc0e83b80d3f6dbe4eb07e7"
+            "url": "https://slproweb.com/download/Win64OpenSSL-4_1_1.msi",
+            "size": 326787072,
+            "md5": "e07233df4417d54375184afe4eb87188",
+            "sha1": "a9b80a0682583fa6225d16554cd9ced5b514ef56",
+            "sha256": "c92a2ebb8ddc02ae97ea8df683e023e0ea6dece4e1b01740ed9413d5ebdc0547",
+            "sha512": "8764471cac4cd5f2c0d1a9c4f204520b2253f5e22ec9a250dfc6ee83bae06411e5f4667a58cec6a8b411ce22e5a1b8aeb9700f9f50f840c022593d6e3b99dd1a"
         },
         "Win64OpenSSL_Light-1_1_1w.exe": {
             "basever": "1.1.1",
@@ -1351,33 +1351,33 @@
             "sha256": "1103fbe7c33a594b0f6f2c356da6cf2b230acec2dc82025110b84dfd39a4490a",
             "sha512": "8f94cc1d466f87347e4bbc4d5f24c26434530784b6b2c85c5d1ecda073e5d719b57295cf10de35afbc039023c51d44f21c0fbca6ca5ea49dd5d92784f378ef4f"
         },
-        "Win64OpenSSL_Light-3_5_9.exe": {
-            "basever": "3.5.9",
+        "Win64OpenSSL_Light-3_5_10.exe": {
+            "basever": "3.5.10",
             "subver": "",
             "arch": "INTEL",
             "bits": 64,
             "light": true,
             "installer": "exe",
-            "url": "https://slproweb.com/download/Win64OpenSSL_Light-3_5_9.exe",
-            "size": 5750416,
-            "md5": "b90375807a7ee2faafb9f6cf188fb29e",
-            "sha1": "9a5cc87c67a7d1a1d5a1ce52741d266d3a0cc2c7",
-            "sha256": "9f4773a32d8a5da770f57ff5ef2dfa7f6c28e9eef2f5bc2e25ac54e6ee1581dc",
-            "sha512": "c105b1bc3630f9a1577da829b70e2f9d74c10e83546cc7e52e8951c33b95fedcba2bd2fa0844461bf2e8d5befca39e46a3c8a0ee30c398332713b54488571811"
+            "url": "https://slproweb.com/download/Win64OpenSSL_Light-3_5_10.exe",
+            "size": 5757954,
+            "md5": "e54154220904cf13e27e1b415bd5ee01",
+            "sha1": "eb45956fbfb9ac053e9e8ba89260dc841d413b8c",
+            "sha256": "0c32f4954d0e619a3547e242b67efe23e347eaa532e4882cff4df86084be4817",
+            "sha512": "5890bc20066376dd3791a2197044a5e6905257b1e25c33c56873e65d74cf7342bd50e6025b8b660d0afe98486236b4dd1c509df678b3ef6ab73381edce9d1919"
         },
-        "Win64OpenSSL_Light-3_5_9.msi": {
-            "basever": "3.5.9",
+        "Win64OpenSSL_Light-3_5_10.msi": {
+            "basever": "3.5.10",
             "subver": "",
             "arch": "INTEL",
             "bits": 64,
             "light": true,
             "installer": "msi",
-            "url": "https://slproweb.com/download/Win64OpenSSL_Light-3_5_9.msi",
-            "size": 6000640,
-            "md5": "c78bdae66bcf0c2e2ed7d750a2446a6f",
-            "sha1": "29f36ef0e174df505dca9d93778b6337a468f431",
-            "sha256": "3f0a32f0f09078805e7470ccfe8d3f4f4f09e498416177d339bd10fc2a95331b",
-            "sha512": "e200b044b7b03264bb5316b27293361b42279e732a52d213881ef138fc6c30fd9b438c2ae122fdb1763adf46a6299c959418c37acbd142baa60f219bf33eb251"
+            "url": "https://slproweb.com/download/Win64OpenSSL_Light-3_5_10.msi",
+            "size": 6008832,
+            "md5": "4e1a903a15baeb1cd780c4ea651e2724",
+            "sha1": "fa8d521788c7fe157b6c9a8124b4f2482dce8678",
+            "sha256": "9b0da8eeb0f8f7714060559271ebdec4e8576d89619659d0b721522c4311f6c3",
+            "sha512": "f49a2f96ddfa2ffcec7579bb46d97ea18f1100aa3deecb683c65705979c4a0d44a7cfda415d14e771d9fa5f73991b300296f1c08cb8f3fa3caadef216e5493be"
         },
         "Win64OpenSSL_Light-3_6_5.exe": {
             "basever": "3.6.5",
@@ -1407,61 +1407,61 @@
             "sha256": "47954f4bd417f0adcb653ee03d4a0e0ce8d75709e386caed88a6f40db1be59a7",
             "sha512": "4fd38e59b10d9665bff9962a0614400c233006a655aa9f07d694760c7bc19521d7dab0fe199cf779f1bbc7ef3b833c0eeb40ae62b88b3fd79a30dab9341d69e2"
         },
-        "Win64OpenSSL_Light-4_0_3.exe": {
-            "basever": "4.0.3",
+        "Win64OpenSSL_Light-4_0_4.exe": {
+            "basever": "4.0.4",
             "subver": "",
             "arch": "INTEL",
             "bits": 64,
             "light": true,
             "installer": "exe",
-            "url": "https://slproweb.com/download/Win64OpenSSL_Light-4_0_3.exe",
-            "size": 5720067,
-            "md5": "82a0fc39fdb8b1c68a31902299c6960c",
-            "sha1": "729801a03c9e12c12dd51f94c767901a63858e60",
-            "sha256": "231f7b0e1f8863487aa2b54cee329881ada2112020b23dac4c8b2c3990daeca6",
-            "sha512": "eb5dce98577f3c361020d35b2021027f836bab50759373e578f440fcca619295e3c9ec5d1ce899148193fe6ab3add858aa48662b80a49ad542683a0b06e1db16"
+            "url": "https://slproweb.com/download/Win64OpenSSL_Light-4_0_4.exe",
+            "size": 5730089,
+            "md5": "a38186e66c06d0fe109074289463fb76",
+            "sha1": "c8b039f379424df6c678a21a4f36f57139077f94",
+            "sha256": "4bcbad8ed0ed28cc17fb949dc76116c98b3ff1a53d6c28daee6e3d3b66fc4831",
+            "sha512": "351ee1a1367eee677b0a12c8c8f9147724382625e352bb534e321b1d5d1d142f7c6e0f26fc8002a1caa36d27af3608e6ab737d471677a0374fa3cb5a34ca044a"
         },
-        "Win64OpenSSL_Light-4_0_3.msi": {
-            "basever": "4.0.3",
+        "Win64OpenSSL_Light-4_0_4.msi": {
+            "basever": "4.0.4",
             "subver": "",
             "arch": "INTEL",
             "bits": 64,
             "light": true,
             "installer": "msi",
-            "url": "https://slproweb.com/download/Win64OpenSSL_Light-4_0_3.msi",
-            "size": 5971968,
-            "md5": "494ed1bcdf99b147d5bb0e8acd5d5a12",
-            "sha1": "06a9ee36588099fde8491081626ab13f9020f577",
-            "sha256": "f51c72d4334429d8c19adec1a4b7059f49cb617c188ccc60f49e11868caf9201",
-            "sha512": "b06dee3a4e187c8d95f08ca51e46948700c6a6ec86fe0b248f45d66db62de7341a0a14168ffdfcf6e5a0107edd6bf8b33fde256e0f5e52d8b817dd7f676cd627"
+            "url": "https://slproweb.com/download/Win64OpenSSL_Light-4_0_4.msi",
+            "size": 5980160,
+            "md5": "430467b61da4623e0a64e81585d8544f",
+            "sha1": "07f0b626b0d16ce47ae9b8e48422ee2b5c6eef6c",
+            "sha256": "7237da2af9eb151cea585ef5714f30603845a6396ae1f64e758e1642d0f171d9",
+            "sha512": "fd2480c53b5e91cb71bd6777b88b9a00482e049ded65cf9870656bbf7e5887039e3ffd6274569960536ddbc18a7cd3ee950459201f4f29bb91d55c55b2c834be"
         },
-        "Win64OpenSSL_Light-4_1_0.exe": {
-            "basever": "4.1.0",
+        "Win64OpenSSL_Light-4_1_1.exe": {
+            "basever": "4.1.1",
             "subver": "",
             "arch": "INTEL",
             "bits": 64,
             "light": true,
             "installer": "exe",
-            "url": "https://slproweb.com/download/Win64OpenSSL_Light-4_1_0.exe",
-            "size": 5983253,
-            "md5": "122b8a4f79f791cae95dc30649b8d5df",
-            "sha1": "11d4268135a4d4c6bcbc6e8d5bffdac302cb5cc5",
-            "sha256": "7d1d4022eea9b89c5c6b691b01145f2e0f69aeaf6668635c8010a5f3f1c8c25d",
-            "sha512": "94d9fa3bc0db880ebc9cb1f3447ccaba528e68030171b3c2876d82686a6e8058371a3f6288668a465746ff16f6b58b567de0d6476585bf938445b0ca7aa3c0f6"
+            "url": "https://slproweb.com/download/Win64OpenSSL_Light-4_1_1.exe",
+            "size": 5994104,
+            "md5": "4019f841ffad695c73d083b66174e9ec",
+            "sha1": "f28c51bd32715be6afb8bc003ebf325f87554797",
+            "sha256": "8622028041d7ce39cf60da276a0601c383d2efae2e16d2631f053952c12f25a6",
+            "sha512": "0e09b658d0134802e41d1d71a51f700abbd18edb047a2ad6b7c61268bd5d31ab2e7690a53cbaee1e9193c1ea7c5d02fe69c15b8a853c1be9bae9de38e112bb2e"
         },
-        "Win64OpenSSL_Light-4_1_0.msi": {
-            "basever": "4.1.0",
+        "Win64OpenSSL_Light-4_1_1.msi": {
+            "basever": "4.1.1",
             "subver": "",
             "arch": "INTEL",
             "bits": 64,
             "light": true,
             "installer": "msi",
-            "url": "https://slproweb.com/download/Win64OpenSSL_Light-4_1_0.msi",
-            "size": 6234112,
-            "md5": "2030b8d994614f7fe1440d87a6e6aa16",
-            "sha1": "f2a01070753a4916ce8be909b158f7a7bcd4f356",
-            "sha256": "d829f32fdb09ddaf2abb1dd425fd2e6893eaf53fa5f219b14ea5d6ba012387ad",
-            "sha512": "79b8256a6c9b51b14aa04c3380ae1466a8f392134d5bb743cec975ed3645a07150fdc3e216f5a2ee90f845555625146ae65e2d4f2bfc28af53fe0e9575312abf"
+            "url": "https://slproweb.com/download/Win64OpenSSL_Light-4_1_1.msi",
+            "size": 6246400,
+            "md5": "a4c0cf3522b0abedc999f1d233085395",
+            "sha1": "d131e69bbf20301c33c307e3920d66f4f05593fa",
+            "sha256": "87f2df4a99b1187a2e0e639d978945320482f449b414839737ea262b784c03c6",
+            "sha512": "01a4ee632201aa35a8587aace3a64dced49731f00a8ce9fd5c6303f8ff83fada04141ce6f61a81990afb855299f900427c7584051536e1904923423ec15cd489"
         },
         "WinUniversalOpenSSL-3_0_22.exe": {
             "basever": "3.0.22",
@@ -1519,19 +1519,19 @@
             "sha256": "625706ebb05d41c789a520ccfd4c71619e83b4cc4aa379e9e786d34a53a625df",
             "sha512": "b0aabcd95af71524532473981e2b5444ea90522e192f52fc89d0e22a7af1f0a0342dacc05046a83725fd9ede1135246f9e85d871881e1b260cee4f4fee317b50"
         },
-        "WinUniversalOpenSSL-3_5_9.exe": {
-            "basever": "3.5.9",
+        "WinUniversalOpenSSL-3_5_10.exe": {
+            "basever": "3.5.10",
             "subver": "",
             "arch": "Universal",
             "bits": -1,
             "light": false,
             "installer": "exe",
-            "url": "https://slproweb.com/download/WinUniversalOpenSSL-3_5_9.exe",
-            "size": 180083594,
-            "md5": "c5db30d774f047dafeb2b5ba0ca5a5bd",
-            "sha1": "2b75994ac6d66ea5068964a48a214bbf4c0939e1",
-            "sha256": "7c70a8199e887faba7fdfeb1646906108f47d61a68b7f00feb13b538d617d4c6",
-            "sha512": "e7de96b81888cf5a0140c637650110aa31557cb46050ac83d1241b8f94393e932106382674ca1b9052ba686f11d62777c1c328bfcab9ad6376f6ccb5d851e917"
+            "url": "https://slproweb.com/download/WinUniversalOpenSSL-3_5_10.exe",
+            "size": 180220273,
+            "md5": "22a7cc3ee7f33e05708787e76b471ba7",
+            "sha1": "929c7aac630d0989022ef8cfdec9b80306df8763",
+            "sha256": "b06a1bc267b53254e52087065d91b7277f3c859fceb5744eab0550ebada2a92e",
+            "sha512": "b4f9424095eee4b1fcba3bb9087a5a98c9252966845a0244805380a56baed85984d801d42148f34ace643dc125af391d24aa6c994f759820b7614defdbb8ebb1"
         },
         "WinUniversalOpenSSL-3_6_5.exe": {
             "basever": "3.6.5",
@@ -1547,33 +1547,33 @@
             "sha256": "7608271eff5e1ec7904a96c8ab20da7d0fcc837d9e50fb27b580333a99e11fe0",
             "sha512": "d7b680ed63b7baa4e07d7ce736c6b1b7b4184364bb48777190aab4310281257b7657f798b1e2cf6cb1592ff16f226c05b23db61315a698d05dbececca077b74b"
         },
-        "WinUniversalOpenSSL-4_0_3.exe": {
-            "basever": "4.0.3",
+        "WinUniversalOpenSSL-4_0_4.exe": {
+            "basever": "4.0.4",
             "subver": "",
             "arch": "Universal",
             "bits": -1,
             "light": false,
             "installer": "exe",
-            "url": "https://slproweb.com/download/WinUniversalOpenSSL-4_0_3.exe",
-            "size": 183947614,
-            "md5": "839a1acecc310e615d5ff99556a30d0c",
-            "sha1": "e3e5d06c5440e0576d05206d48e204b8a487be67",
-            "sha256": "423920b3d24fce13281406786dc7f405b5ccf2ea3cd8fe954ee3a8bfa085df66",
-            "sha512": "57551f4ee3e3a27125147c4dafa483455a7d3b5a4c5213defd6452aaaf7a3dd28aa211990a0a7e42150f6ef254e33a370e657f84dae272cc8b260f8c0a9f8dcd"
+            "url": "https://slproweb.com/download/WinUniversalOpenSSL-4_0_4.exe",
+            "size": 184158536,
+            "md5": "abddd5d7c6c893caaecd397a34ac3753",
+            "sha1": "df77576ec0d9fee8da4fe49efc75f2785792f1f0",
+            "sha256": "c0796f741b75300f613fd53dd7c72fdfe03644d74720ec52f0bedd13b442500a",
+            "sha512": "67145fbb983e8369b05286043ffb1d39928d3a3da6d9eaa3f2ddedc8f519c0bae4b3bafb7cc9446e2bfd9a91882f67862a13be9a54bb21f935038ade1fbf7d20"
         },
-        "WinUniversalOpenSSL-4_1_0.exe": {
-            "basever": "4.1.0",
+        "WinUniversalOpenSSL-4_1_1.exe": {
+            "basever": "4.1.1",
             "subver": "",
             "arch": "Universal",
             "bits": -1,
             "light": false,
             "installer": "exe",
-            "url": "https://slproweb.com/download/WinUniversalOpenSSL-4_1_0.exe",
-            "size": 194981481,
-            "md5": "c8ee244bb1cdfcf3c6f92a7cd91fbceb",
-            "sha1": "dc179f14c92db7aa4d0e1f9013ede9bb89b75ee3",
-            "sha256": "6a9e711fb6c81d44810e0cdb5a2a9011c74cffdf61232e98e61524d9b25ae2e9",
-            "sha512": "406b8bd64bd520ebadd608fcff1647fbc0fe6bc3a5465ebcaaf22a6bfa81b3b90b8ddf5a0112fa516326699786c492bed00954a0c0479d5278e2767569a2948c"
+            "url": "https://slproweb.com/download/WinUniversalOpenSSL-4_1_1.exe",
+            "size": 195205577,
+            "md5": "7dcc3523ed84e84f0e4042f8deb14058",
+            "sha1": "ef25a8d3251cba198f8afc6ace19feb0701b23a7",
+            "sha256": "97162e7c5905e4016c212493d9950076fd6d553e95039c745061749388c217f2",
+            "sha512": "cbde740e86b4aea62cdcf2cc7c309d8e684b0190b43db705cb36882788ed16c9f90e83a0161d228610b798f1c800657e1b74788ea997c8bc7ef785ba219a8db5"
         },
         "WinUniversalOpenSSL_Light-3_0_22.exe": {
             "basever": "3.0.22",
@@ -1631,19 +1631,19 @@
             "sha256": "c64a228d55e3a9d01417b1d973a963073313321e510bf0f7be7c936ee44e6c57",
             "sha512": "0b1d03e229162448e6fc3b8d6a2ef4612c953edf12fec87856cb32c5b6635b2daad8f12d0f45b49a8bb161fda543f1e24e3ef1aaf62c16d0b8f505a6894bad36"
         },
-        "WinUniversalOpenSSL_Light-3_5_9.exe": {
-            "basever": "3.5.9",
+        "WinUniversalOpenSSL_Light-3_5_10.exe": {
+            "basever": "3.5.10",
             "subver": "",
             "arch": "Universal",
             "bits": -1,
             "light": true,
             "installer": "exe",
-            "url": "https://slproweb.com/download/WinUniversalOpenSSL_Light-3_5_9.exe",
-            "size": 15969365,
-            "md5": "477aab4a50dbf975553f48e0d4d6ca11",
-            "sha1": "97d9d8d2f32cf69b547db5ff4cd4e1d67a6f3696",
-            "sha256": "9c4adfb0322d0abdaa63fd1e43a3ee49b4e9b6cae04058d2d14924ecfc478de5",
-            "sha512": "915923279227a71a338ddc6ea1dbd11e550b3333a5576faa0f6957aa6d33de1377694710416d484fb87a170f86d5fe751d3671ef6357b1b0a8e7363b867b4da2"
+            "url": "https://slproweb.com/download/WinUniversalOpenSSL_Light-3_5_10.exe",
+            "size": 15986143,
+            "md5": "d3d7fbe48078dec6957d9c230957931d",
+            "sha1": "e76a4cbdec6613db0611b911c75757b212ac2e8c",
+            "sha256": "8e0db64cda96dc0e49d9810447341b20f5209e21a7425e95fc4d8270c6b21bcd",
+            "sha512": "2c67f6f61c0db50d3ce4903599382b7a97bdb759706b61a54f68a69094c409111e8565e5eadd4aef70e3b149929ae73e7ad7b34f10bfe4ee450daa41739624e9"
         },
         "WinUniversalOpenSSL_Light-3_6_5.exe": {
             "basever": "3.6.5",
@@ -1659,33 +1659,33 @@
             "sha256": "04d65eba731552fe0f974b342aa0173aa5f62066e06b69cce7dffd22f34641e5",
             "sha512": "14e568647df699d3994cc31a89c585abb5d2b38db45f74c829f99e1cd9a6bab0b23f2dfb2baf3dc1c2c19f324d2428f36b9e36c1ccde25f17da455f32a0e4cc5"
         },
-        "WinUniversalOpenSSL_Light-4_0_3.exe": {
-            "basever": "4.0.3",
+        "WinUniversalOpenSSL_Light-4_0_4.exe": {
+            "basever": "4.0.4",
             "subver": "",
             "arch": "Universal",
             "bits": -1,
             "light": true,
             "installer": "exe",
-            "url": "https://slproweb.com/download/WinUniversalOpenSSL_Light-4_0_3.exe",
-            "size": 16048468,
-            "md5": "7125941fc0833af3c6b1ed7eef9b8dc4",
-            "sha1": "d5f5f759d0fad7a6d113273d0947af08a256e388",
-            "sha256": "9e443afefa21cb1616e7978e3533a764d7e5a6d85f43b59acb9957acdf97ca7f",
-            "sha512": "37573629ab8993becef019c70fda5249d17a30ee87c52c023539889c36e3a19e69936de2695fba339c243f290b7794141d1333bbc7832522f44b9b2d0f778813"
+            "url": "https://slproweb.com/download/WinUniversalOpenSSL_Light-4_0_4.exe",
+            "size": 16072363,
+            "md5": "e39dfc245cf81ebe62d44cc58d70ba9f",
+            "sha1": "975b41479f27dc6a704f3940347b0b9fee1f748c",
+            "sha256": "15e5c70e26c0aeb7399839b9e18fa14abb2e8827bbfbc8fc5bc0b3ec0f9fe3a4",
+            "sha512": "10541e0a5107522fca0d1c8b83a3b39d1d9dface29352dbfbfbf67d414c343a669fc8aa3065401159ffa97252d30f60629827fb51f6d1e57b50f40c8b80c10c3"
         },
-        "WinUniversalOpenSSL_Light-4_1_0.exe": {
-            "basever": "4.1.0",
+        "WinUniversalOpenSSL_Light-4_1_1.exe": {
+            "basever": "4.1.1",
             "subver": "",
             "arch": "Universal",
             "bits": -1,
             "light": true,
             "installer": "exe",
-            "url": "https://slproweb.com/download/WinUniversalOpenSSL_Light-4_1_0.exe",
-            "size": 16632103,
-            "md5": "623468b94c4f3ef24b29d5f8c321d44b",
-            "sha1": "40ccb4e71906d8b004196e98069f190de48edee0",
-            "sha256": "f26a265effc77177747daf91cbbd3861630cca6322020eae89cca25d8b969854",
-            "sha512": "e3e4055f964d87f9ebe0fc93c928b3ae217a983b5ef7d84e298c908ef2ad1e271f229d55506a62b52f847126fde321f82297b9eeaf935e2665fb599fbb564c31"
+            "url": "https://slproweb.com/download/WinUniversalOpenSSL_Light-4_1_1.exe",
+            "size": 16660545,
+            "md5": "02e07784c405640b3b0e8c6fed8090b8",
+            "sha1": "35d8be3c9680f7bd2ad2b73f907e0e57d42f5448",
+            "sha256": "ebe1e9c506c5ee9566fed54dc16951d039bd634944a2b7bf52823ff55e16e3d1",
+            "sha512": "57e56fc7c33c6f7b929a523b5af237e5c079439095ff67d00415f11e7bb4b7c0198d09447754720cdfa7d8ebacf96848417c63121b36f35f50e1590343ac0b6e"
         }
     }
 }
